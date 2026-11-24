@@ -27,7 +27,6 @@ public class PreguntaVisible
 
         return new PreguntaVisible(
             pregunta.texto,
-            pregunta.opciones
-        );
+            pregunta.opciones);
     }
 }
